@@ -1,0 +1,21 @@
+*{
+    direction: rtl;
+}
+.login-box{
+    width: 300px;
+    height: fit-content;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.image-box{
+    height: 110px;
+    width: 110px;
+    border: 2px black solid;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

@@ -1,0 +1,40 @@
+
+.product-box{
+    direction: rtl;
+    display: flex;
+    position: absolute;
+    top: 250px;
+    right: 100;
+    width: 900px;
+}
+
+.space{
+    height: 10px;
+    width: 100px;
+}
+
+.product-price, .product-desc, .product-weight, .product-order{
+    margin-top: 32px;
+}
+
+.product-order{
+    height: 43px;
+    width: 550px;
+    text-align: center;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 18px;
+    background: var(--add-basket);
+    border: 5px solid var(--main-theme);
+}
+
+.superlatives{
+    top: 1200px !important;
+}
+
+
+.product-sail{
+    top: 700px !important;
+}

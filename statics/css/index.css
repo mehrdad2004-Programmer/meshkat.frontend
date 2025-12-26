@@ -1,0 +1,17 @@
+
+/* THEME PART */
+@import url("theme/themes.css");
+
+/* HEADER PART */
+@import url("index/header.css");
+
+/* PRODUCTBODY PART */
+@import url("index/productBody.css");
+
+/* CONTACT-US PART */
+@import url("index/contact-us.css");
+
+body{
+    background-color: var(--body-theme);
+}
+

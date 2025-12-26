@@ -1,0 +1,60 @@
+.contact-us{
+    position: absolute;
+    direction: rtl;
+    text-align: right;
+    background-color: var(--main-theme);
+    padding: 20px;
+    width: 90%;
+    top: 1970px;
+    left: 50%;
+    transform: translate(-50%);
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+.contact-us > .img, .contact-us > .img > img{
+    height: 350px;
+    width: 350px;
+    border-radius: 20px;
+}
+
+.address-bar{
+    font-weight: bold;
+}
+
+.address-title, .phone-title, .social-title{
+    display: flex;
+    font-weight: bold;
+}
+
+.contact-box, .phone-box, .social-box{
+    margin-top: 30px;
+}
+
+.social-desc, .phone-desc, .address-desc{
+    margin-top: 20px;
+}
+
+.social{
+    height: 50px;
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.social > img{
+    height: 50px;
+    width: 50px;
+}
+
+.social-desc{
+    display: flex;
+}
+
+.telegram > img{
+    height: 43px;
+    width: 43px;
+}

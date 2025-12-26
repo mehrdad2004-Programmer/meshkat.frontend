@@ -1,0 +1,20 @@
+.square-header{
+    position: relative;
+    overflow: hidden;
+}
+
+.square-box-2{
+    /* Rectangle 1 */
+
+    position: relative;
+    width: 1473.73px;
+    height: 1234.55px;
+    left: -900px;
+    top: -800px;
+
+    background: var(--main-theme);
+    border-radius: 159px;
+    transform: rotate(69.2deg);
+    overflow: hidden;
+}
+

@@ -1,0 +1,12 @@
+.d-rtl{
+    direction: rtl;
+}
+
+.d-ltr{
+    direction: ltr;
+}
+
+.space{
+    height: 30px;
+    width: 30px;
+}
