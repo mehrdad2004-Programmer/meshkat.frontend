@@ -40,10 +40,6 @@ textarea{
 
 .order-box{
     padding: 10px;
-    position: absolute;
-    top: 900px;
-    left: 50%;
-    transform: translate(-50%);
     display: flex;
     flex-direction: row-reverse;
     justify-content: space-between;

@@ -101,44 +101,42 @@
                         <th scope="col">عنوان محصول</th>
                         <th scope="col">وزن</th>
                         <th scope="col">قیمت</th>
+                        <th scope="col">عملیات</th>
                     </tr>
                 </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">1</th>
-                        <td>Mark</td>
-                        <td>Otto</td>
-                        <td>@mdo</td>
-                        <td>@mdo</td>
-                    </tr>
+                <tbody id="basket-container">
+
+
                 </tbody>
             </table>
+
+            <div class="order-box">
+                <div class="sum">
+                    <span>جمع کل : </span>
+                    <span id="total_box"></span>
+                    <span>ریال</span>
+                </div>
+
+                <div class="order-button">
+                    <button id="order-btn">ثبت سفارش</button>
+                </div>
+            </div>
         </div>
 
     </div>
 
 
-    <div class="description-box">
+    <!-- <div class="description-box">
         <div class="desc-title">
             <span class="fw-bold">توضیحات (اختیاری)</span>
         </div>
         <div class="desc-input">
             <textarea class="form-control" id="desc"></textarea>
         </div>
-    </div>
+    </div> -->
 
-    <div class="order-box">
-        <div class="sum">
-            <span>جمع کل : </span>
-            <span>50000</span>
-            <span>ریال</span>
-        </div>
 
-        <div class="order-button">
-            <button>ثبت سفارش</button>
-        </div>
-    </div>
-
+    <script src="statics/js/basket.js"></script>
 </body>
 
 </html>

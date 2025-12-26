@@ -1,5 +1,5 @@
 .d-rtl{
-    direction: rtl;
+    direction: rtl !important;
 }
 
 .d-ltr{

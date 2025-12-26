@@ -29,12 +29,12 @@ document.addEventListener('DOMContentLoaded', function () {
                         if (shopping_products) {
                             title = shopping_products.title;
                             thumbnail = shopping_products.thumbnail;
-                            totalAmount += shopping_products.price;
+                            totalAmount += shopping_products.price * detail.weight;
                         }
                     });
                     
                     counter++;
-                    accepted.innerHTML += `                
+                    accepted.innerHTML += `               
                     <tr>
                         <td>${counter}</td>
                         <td>
@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded', function () {
                         <td>${fname} ${lname}</td>
                         <td>${totalAmount}</td>
                         <td>
-                            <a href='#' class='btn btn-primary'>فاکتور</a>
+                            <a href='bill.html?tr_code=${tr_code}' class='btn btn-primary'>فاکتور</a>
                         </td>
                     </tr>`
                 })
@@ -93,7 +93,7 @@ document.addEventListener('DOMContentLoaded', function () {
                         <td>
                             <a href='#' class='btn btn-success accept' tr_code='${tr_code}'>تایید</a>
                             <a href='#' class='btn btn-danger cancel' tr_code='${tr_code}'>لغو</a>
-                            <a href='#' class='btn btn-primary'>فاکتور</a>
+                            <a href='bill.html?tr_code=${tr_code}' class='btn btn-primary'>فاکتور</a>
                         </td>
                     </tr>`
                 })
